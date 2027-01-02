@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<a href="https://portfolio-website-omega-ashen-64.vercel.app/">
+<a href="https://dev-portfolio-neon-three.vercel.app/">
   <img src="https://img.shields.io/badge/portfolio-visit_→-ff5a2c?style=flat-square&labelColor=0a0a09" alt="Portfolio"/>
 </a>
 <a href="https://www.linkedin.com/in/abhinav-chaudhary-11-/">
@@ -88,7 +88,7 @@ National-level shooting taught me focus. I spend it on your code.
 
 <sub><code>DONE READING CODE?</code></sub>
 
-<a href="https://portfolio-website-omega-ashen-64.vercel.app/">
+<a href="https://dev-portfolio-neon-three.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&size=34&duration=2200&pause=2500&color=FF5A2C&center=true&vCenter=true&width=420&height=56&lines=Take+a+shot.;Aim+for+a+10.9." alt="Take a shot"/>
 </a>
 
